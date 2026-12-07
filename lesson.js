@@ -1,5 +1,6 @@
 'use strict';
 const home = document.getElementById('home');
+const filesPage = document.getElementById('files');
 const gym = document.getElementById('gym');
 const gymVideo = document.getElementById('gymVideo');
 const gymError = gym.querySelector('.media-error');
@@ -56,6 +57,8 @@ function showPage(moveFocus) {
   const isPhon = location.hash === '#phon';
   const isChain = location.hash === '#chain';
   const isGym = location.hash === '#gym';
+  const isFiles = location.hash === '#files';
+  filesPage.hidden = !isFiles;
   gym.hidden = !isGym;
   if (!isGym && !gymVideo.paused) gymVideo.pause();
   chainPage.hidden = !isChain;
@@ -65,11 +68,11 @@ function showPage(moveFocus) {
     tracks.forEach(track => { if (track.readyState) track.currentTime = 0; });
     syncScene();
   }
-  home.hidden = isLesson || isPhon || isChain || isGym;
+  home.hidden = isLesson || isPhon || isChain || isGym || isFiles;
   phon.hidden = !isPhon;
   lesson.hidden = !isLesson;
   if (moveFocus) {
-    document.getElementById(isLesson ? 'lessonTitle' : isPhon ? 'phonTitle' : isChain ? 'chainTitle' : isGym ? 'gymTitle' : 'homeTitle').focus({preventScroll:true});
+    document.getElementById(isLesson ? 'lessonTitle' : isPhon ? 'phonTitle' : isChain ? 'chainTitle' : isGym ? 'gymTitle' : isFiles ? 'filesTitle' : 'homeTitle').focus({preventScroll:true});
     window.scrollTo({top:0,behavior:'instant'});
   }
 }
