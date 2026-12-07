@@ -2,6 +2,19 @@
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Занятие № 5. Описание предметов</title><meta name="description" content="Развитие речи. Занятие № 5. Описание предметов."><meta name="theme-color" content="#f5f2ea">
 <meta property="og:type" content="website"><meta property="og:title" content="Занятие № 5. Описание предметов"><meta property="og:description" content="Развитие речи. Скоро в школу."><meta name="twitter:title" content="Занятие № 5. Описание предметов">
+<link rel="canonical" href="https://yalica.github.io/RR_zanyatie-5/">
+<meta property="og:url" content="https://yalica.github.io/RR_zanyatie-5/">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:image" content="https://yalica.github.io/RR_zanyatie-5/preview-5.jpg">
+<meta property="og:image:secure_url" content="https://yalica.github.io/RR_zanyatie-5/preview-5.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta property="og:image:alt" content="Развитие речи. Занятие №5">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:description" content="Развитие речи. Скоро в школу.">
+<meta name="twitter:image" content="https://yalica.github.io/RR_zanyatie-5/preview-5.jpg">
+<meta name="twitter:image:alt" content="Развитие речи. Занятие №5">
 <link rel="icon" href="avatar.jpg" type="image/jpeg"><style>
 :root{--paper:#f5f2ea;--ink:#293d35;--muted:#6b766d;--line:#d8ddd0;--sage:#dee8d6;--peach:#f3dfce;--white:#fffdf8;--green:#3b624b;--radius:24px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.5;min-height:100vh;min-height:100svh}button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}button{font:inherit}a{color:inherit}button{color:inherit}button:focus-visible,a:focus-visible{outline:3px solid #bc782f;outline-offset:5px}[hidden]{display:none!important}svg{display:block}.icon{width:24px;height:24px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
@@ -119,7 +132,38 @@
 #gymLead{max-width:780px}
 #gym video{display:block;width:100%;height:auto;aspect-ratio:16/9;max-height:70svh;object-fit:contain;background:#1e2722;border-radius:14px}
 @media(max-width:620px){#gym .detail-lead{font-size:17px}}
-</style></head>
+
+.pdf-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.pdf-card{border:1px solid var(--line);background:var(--white);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.pdf-preview{height:210px;background:#e9eddf;display:grid;place-items:center;overflow:hidden;padding:18px}
+.pdf-preview img{width:100%;height:100%;object-fit:contain}
+.pdf-preview .icon{width:60px;height:60px;color:#829276;stroke-width:1}
+.pdf-body{padding:20px;display:flex;flex-direction:column;flex:1}
+.pdf-body h3{font-size:23px;font-weight:400;margin:0 0 8px;overflow-wrap:anywhere}
+.pdf-body p{margin:0 0 18px;font-size:15px;color:var(--muted)}
+.pdf-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:auto}
+.download{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--green);color:white;border-radius:12px;padding:12px 17px;text-decoration:none;font:14px Arial,sans-serif;min-height:44px}
+.download .icon{width:18px;height:18px}
+.open-pdf{font:14px Arial,sans-serif;text-underline-offset:4px;min-height:44px;display:flex;align-items:center}
+.pdf-preview{position:relative;width:100%;height:340px;border:0;border-radius:0;cursor:zoom-in;padding:18px 18px 42px;font:inherit;color:var(--ink)}
+.pdf-preview::after{content:'Нажмите, чтобы увеличить';position:absolute;bottom:12px;left:10px;right:10px;font:12px Arial,sans-serif;text-align:center;color:var(--muted)}
+.pdf-preview:disabled{cursor:default}
+.pdf-preview:disabled::after{content:'Превью недоступно'}
+.pdf-preview img{filter:drop-shadow(0 2px 3px #00000015)}
+.pdf-dialog{width:min(960px,calc(100vw - 24px));max-width:none;max-height:calc(100vh - 24px);max-height:calc(100svh - 24px);border:1px solid var(--line);border-radius:20px;padding:0;background:var(--white);color:var(--ink);overflow:hidden}
+.pdf-dialog:not([open]){display:none}
+.pdf-dialog[open]{display:flex;flex-direction:column}
+.pdf-dialog::backdrop{background:#18261ddd}
+.pdf-dialog-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px;border-bottom:1px solid var(--line);flex-shrink:0}
+.pdf-dialog-head h2{margin:0;font-size:21px;font-weight:400;line-height:1.2}
+.pdf-dialog-image{display:flex;justify-content:center;min-height:0;padding:14px;background:#e9eddf;overflow:auto}
+.pdf-dialog-image img{display:block;max-width:100%;width:auto;height:auto;max-height:calc(100vh - 205px);max-height:calc(100svh - 205px);object-fit:contain}
+.pdf-dialog-footer{display:flex;justify-content:center;flex-shrink:0;padding:12px}
+.file-group{margin:30px 0 40px}
+.file-group-title{font-size:29px;font-weight:400;line-height:1.2;margin:0 0 18px}
+#files .pdf-preview img{object-fit:contain;background:white}
+@media(max-width:620px){.pdf-grid{grid-template-columns:1fr}.pdf-dialog-head{padding:12px;gap:8px}.pdf-dialog-head h2{font-size:18px}.pdf-dialog-image{padding:8px}}
+#files .pdf-preview img{min-height:0;max-height:100%}body:has(#pdfDialog[open]){overflow:hidden}</style></head>
 <body><svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
 <defs>
 <symbol id="i-arrow" viewBox="0 0 24 24">
@@ -185,6 +229,21 @@
 </div>
 <a class="tile picture-tile peach gym-tile" href="#gym" aria-label="Артикуляционная гимнастика: Грибок">
 <img src="Грибок — баннер 4-3, белый гриб.jpg" width="1200" height="900" alt="Артикуляционное упражнение «Грибок»">
+<span class="arrow tile-arrow">
+<svg class="icon" aria-hidden="true">
+<use href="#i-arrow"/>
+</svg>
+</span>
+</a>
+</div>
+<div class="menu-row">
+<div class="row-label">
+<span class="section-index">04</span>
+<h2>Файлы для скачивания</h2>
+<p>Материалы для печати</p>
+</div>
+<a class="tile picture-tile peach gym-tile" href="#files" aria-label="Файлы для скачивания">
+<img src="files-oblozhka.jpg" width="1440" height="1080" alt="Файлы для скачивания: раскраски, разрезалки и обводилки" loading="lazy">
 <span class="arrow tile-arrow">
 <svg class="icon" aria-hidden="true">
 <use href="#i-arrow"/>
@@ -270,7 +329,214 @@
 <p><strong>Помните: главное в артикуляционной гимнастике — правильное положение языка, точность движений и постепенное освоение новых навыков, а не количество повторений.</strong></p>
 </article>
 </section>
-</main><footer class="site-footer">
+<section id="files" class="page" hidden aria-labelledby="filesTitle">
+<a class="back" href="#home">
+<svg class="icon" aria-hidden="true">
+<use href="#i-back"/>
+</svg>Назад к занятию</a>
+<h1 id="filesTitle" class="detail-title" tabindex="-1">Файлы для скачивания</h1>
+<section class="file-group">
+<h2 class="file-group-title">Раскраски</h2><div class="pdf-grid">
+<article class="pdf-card">
+<button class="pdf-preview" type="button" data-preview="Раскраска 01 — Шарфы перед прогулкой.jpg" data-pdf="Раскраска 01 — Шарфы перед прогулкой.pdf" data-title="Раскраска № 1" aria-label="Увеличить: Раскраска № 1">
+<img src="Раскраска 01 — Шарфы перед прогулкой.jpg" width="1050" height="743" alt="" loading="lazy">
+</button>
+<div class="pdf-body">
+<h3>Раскраска № 1</h3>
+<div class="pdf-actions">
+<a class="download" href="Раскраска 01 — Шарфы перед прогулкой.pdf" download>
+<svg class="icon" aria-hidden="true">
+<use href="#i-download"/>
+</svg>Скачать PDF</a>
+<a class="open-pdf" href="Раскраска 01 — Шарфы перед прогулкой.pdf" target="_blank" rel="noopener">Открыть PDF</a>
+</div>
+</div>
+</article>
+<article class="pdf-card">
+<button class="pdf-preview" type="button" data-preview="Раскраска 02 — Два шарфа на скамейке.jpg" data-pdf="Раскраска 02 — Два шарфа на скамейке.pdf" data-title="Раскраска № 2" aria-label="Увеличить: Раскраска № 2">
+<img src="Раскраска 02 — Два шарфа на скамейке.jpg" width="1050" height="743" alt="" loading="lazy">
+</button>
+<div class="pdf-body">
+<h3>Раскраска № 2</h3>
+<div class="pdf-actions">
+<a class="download" href="Раскраска 02 — Два шарфа на скамейке.pdf" download>
+<svg class="icon" aria-hidden="true">
+<use href="#i-download"/>
+</svg>Скачать PDF</a>
+<a class="open-pdf" href="Раскраска 02 — Два шарфа на скамейке.pdf" target="_blank" rel="noopener">Открыть PDF</a>
+</div>
+</div>
+</article>
+<article class="pdf-card">
+<button class="pdf-preview" type="button" data-preview="Раскраска 03 — Завязываем ботинки.jpg" data-pdf="Раскраска 03 — Завязываем ботинки.pdf" data-title="Раскраска № 3" aria-label="Увеличить: Раскраска № 3">
+<img src="Раскраска 03 — Завязываем ботинки.jpg" width="1050" height="743" alt="" loading="lazy">
+</button>
+<div class="pdf-body">
+<h3>Раскраска № 3</h3>
+<div class="pdf-actions">
+<a class="download" href="Раскраска 03 — Завязываем ботинки.pdf" download>
+<svg class="icon" aria-hidden="true">
+<use href="#i-download"/>
+</svg>Скачать PDF</a>
+<a class="open-pdf" href="Раскраска 03 — Завязываем ботинки.pdf" target="_blank" rel="noopener">Открыть PDF</a>
+</div>
+</div>
+</article>
+<article class="pdf-card">
+<button class="pdf-preview" type="button" data-preview="Раскраска 04 — Друзья на снегу.jpg" data-pdf="Раскраска 04 — Друзья на снегу.pdf" data-title="Раскраска № 4" aria-label="Увеличить: Раскраска № 4">
+<img src="Раскраска 04 — Друзья на снегу.jpg" width="1050" height="743" alt="" loading="lazy">
+</button>
+<div class="pdf-body">
+<h3>Раскраска № 4</h3>
+<div class="pdf-actions">
+<a class="download" href="Раскраска 04 — Друзья на снегу.pdf" download>
+<svg class="icon" aria-hidden="true">
+<use href="#i-download"/>
+</svg>Скачать PDF</a>
+<a class="open-pdf" href="Раскраска 04 — Друзья на снегу.pdf" target="_blank" rel="noopener">Открыть PDF</a>
+</div>
+</div>
+</article>
+</div></section>
+<section class="file-group">
+<h2 class="file-group-title">Разрезалки</h2><div class="pdf-grid">
+<article class="pdf-card">
+<button class="pdf-preview" type="button" data-preview="Разрезалка 01 — Пора одеваться.jpg" data-pdf="Разрезалка 01 — Пора одеваться.pdf" data-title="Разрезалка № 1" aria-label="Увеличить: Разрезалка № 1">
+<img src="Разрезалка 01 — Пора одеваться.jpg" width="743" height="1050" alt="" loading="lazy">
+</button>
+<div class="pdf-body">
+<h3>Разрезалка № 1</h3>
+<div class="pdf-actions">
+<a class="download" href="Разрезалка 01 — Пора одеваться.pdf" download>
+<svg class="icon" aria-hidden="true">
+<use href="#i-download"/>
+</svg>Скачать PDF</a>
+<a class="open-pdf" href="Разрезалка 01 — Пора одеваться.pdf" target="_blank" rel="noopener">Открыть PDF</a>
+</div>
+</div>
+</article>
+<article class="pdf-card">
+<button class="pdf-preview" type="button" data-preview="Разрезалка 02 — Сравниваем узоры.jpg" data-pdf="Разрезалка 02 — Сравниваем узоры.pdf" data-title="Разрезалка № 2" aria-label="Увеличить: Разрезалка № 2">
+<img src="Разрезалка 02 — Сравниваем узоры.jpg" width="743" height="1050" alt="" loading="lazy">
+</button>
+<div class="pdf-body">
+<h3>Разрезалка № 2</h3>
+<div class="pdf-actions">
+<a class="download" href="Разрезалка 02 — Сравниваем узоры.pdf" download>
+<svg class="icon" aria-hidden="true">
+<use href="#i-download"/>
+</svg>Скачать PDF</a>
+<a class="open-pdf" href="Разрезалка 02 — Сравниваем узоры.pdf" target="_blank" rel="noopener">Открыть PDF</a>
+</div>
+</div>
+</article>
+<article class="pdf-card">
+<button class="pdf-preview" type="button" data-preview="Разрезалка 03 — Шнурки завязаны.jpg" data-pdf="Разрезалка 03 — Шнурки завязаны.pdf" data-title="Разрезалка № 3" aria-label="Увеличить: Разрезалка № 3">
+<img src="Разрезалка 03 — Шнурки завязаны.jpg" width="743" height="1050" alt="" loading="lazy">
+</button>
+<div class="pdf-body">
+<h3>Разрезалка № 3</h3>
+<div class="pdf-actions">
+<a class="download" href="Разрезалка 03 — Шнурки завязаны.pdf" download>
+<svg class="icon" aria-hidden="true">
+<use href="#i-download"/>
+</svg>Скачать PDF</a>
+<a class="open-pdf" href="Разрезалка 03 — Шнурки завязаны.pdf" target="_blank" rel="noopener">Открыть PDF</a>
+</div>
+</div>
+</article>
+<article class="pdf-card">
+<button class="pdf-preview" type="button" data-preview="Разрезалка 04 — Выходим на прогулку.jpg" data-pdf="Разрезалка 04 — Выходим на прогулку.pdf" data-title="Разрезалка № 4" aria-label="Увеличить: Разрезалка № 4">
+<img src="Разрезалка 04 — Выходим на прогулку.jpg" width="743" height="1050" alt="" loading="lazy">
+</button>
+<div class="pdf-body">
+<h3>Разрезалка № 4</h3>
+<div class="pdf-actions">
+<a class="download" href="Разрезалка 04 — Выходим на прогулку.pdf" download>
+<svg class="icon" aria-hidden="true">
+<use href="#i-download"/>
+</svg>Скачать PDF</a>
+<a class="open-pdf" href="Разрезалка 04 — Выходим на прогулку.pdf" target="_blank" rel="noopener">Открыть PDF</a>
+</div>
+</div>
+</article>
+</div></section>
+<section class="file-group">
+<h2 class="file-group-title">Обводилки</h2><div class="pdf-grid">
+<article class="pdf-card">
+<button class="pdf-preview" type="button" data-preview="Обводилка 01 — Два шарфа с узорами.jpg" data-pdf="Обводилка 01 — Два шарфа с узорами.pdf" data-title="Обводилка № 1" aria-label="Увеличить: Обводилка № 1">
+<img src="Обводилка 01 — Два шарфа с узорами.jpg" width="743" height="1050" alt="" loading="lazy">
+</button>
+<div class="pdf-body">
+<h3>Обводилка № 1</h3>
+<div class="pdf-actions">
+<a class="download" href="Обводилка 01 — Два шарфа с узорами.pdf" download>
+<svg class="icon" aria-hidden="true">
+<use href="#i-download"/>
+</svg>Скачать PDF</a>
+<a class="open-pdf" href="Обводилка 01 — Два шарфа с узорами.pdf" target="_blank" rel="noopener">Открыть PDF</a>
+</div>
+</div>
+</article>
+<article class="pdf-card">
+<button class="pdf-preview" type="button" data-preview="Обводилка 02 — Шапка и зимние ботинки.jpg" data-pdf="Обводилка 02 — Шапка и зимние ботинки.pdf" data-title="Обводилка № 2" aria-label="Увеличить: Обводилка № 2">
+<img src="Обводилка 02 — Шапка и зимние ботинки.jpg" width="743" height="1050" alt="" loading="lazy">
+</button>
+<div class="pdf-body">
+<h3>Обводилка № 2</h3>
+<div class="pdf-actions">
+<a class="download" href="Обводилка 02 — Шапка и зимние ботинки.pdf" download>
+<svg class="icon" aria-hidden="true">
+<use href="#i-download"/>
+</svg>Скачать PDF</a>
+<a class="open-pdf" href="Обводилка 02 — Шапка и зимние ботинки.pdf" target="_blank" rel="noopener">Открыть PDF</a>
+</div>
+</div>
+</article>
+<article class="pdf-card">
+<button class="pdf-preview" type="button" data-preview="Обводилка 03 — Скамейка и шарфы.jpg" data-pdf="Обводилка 03 — Скамейка и шарфы.pdf" data-title="Обводилка № 3" aria-label="Увеличить: Обводилка № 3">
+<img src="Обводилка 03 — Скамейка и шарфы.jpg" width="743" height="1050" alt="" loading="lazy">
+</button>
+<div class="pdf-body">
+<h3>Обводилка № 3</h3>
+<div class="pdf-actions">
+<a class="download" href="Обводилка 03 — Скамейка и шарфы.pdf" download>
+<svg class="icon" aria-hidden="true">
+<use href="#i-download"/>
+</svg>Скачать PDF</a>
+<a class="open-pdf" href="Обводилка 03 — Скамейка и шарфы.pdf" target="_blank" rel="noopener">Открыть PDF</a>
+</div>
+</div>
+</article>
+<article class="pdf-card">
+<button class="pdf-preview" type="button" data-preview="Обводилка 04 — Узорные варежки.jpg" data-pdf="Обводилка 04 — Узорные варежки.pdf" data-title="Обводилка № 4" aria-label="Увеличить: Обводилка № 4">
+<img src="Обводилка 04 — Узорные варежки.jpg" width="743" height="1050" alt="" loading="lazy">
+</button>
+<div class="pdf-body">
+<h3>Обводилка № 4</h3>
+<div class="pdf-actions">
+<a class="download" href="Обводилка 04 — Узорные варежки.pdf" download>
+<svg class="icon" aria-hidden="true">
+<use href="#i-download"/>
+</svg>Скачать PDF</a>
+<a class="open-pdf" href="Обводилка 04 — Узорные варежки.pdf" target="_blank" rel="noopener">Открыть PDF</a>
+</div>
+</div>
+</article>
+</div></section>
+</section>
+</main><dialog id="pdfDialog" class="pdf-dialog" aria-labelledby="pdfDialogTitle">
+<div class="pdf-dialog-head">
+<h2 id="pdfDialogTitle">Просмотр материала</h2>
+<button id="closePdfDialog" type="button" class="close-preview">Закрыть ✕</button>
+</div>
+<div class="pdf-dialog-image">
+<img id="largePdfPreview" alt="" draggable="false">
+</div>
+<div class="pdf-dialog-footer">
+<a id="dialogDownload" class="download" download>Скачать PDF</a>
+</div>
+</dialog><footer class="site-footer">
 <span class="footer-brand">Скоро в школу<span class="footer-author">Автор Лисица Яна</span>
 </span>
 <div class="footer-community">
@@ -285,4 +551,4 @@
 </footer></div><dialog id="fullPicture" class="illustration-dialog" aria-label="Картинка крупным планом">
 <div class="illustration-dialog-head"><form method="dialog"><button class="close-preview" type="submit">Закрыть</button></form></div>
 <img id="fullImage" alt="">
-</dialog><script src="lesson.js" defer></script><script src="chain-plan.js" defer></script><script src="chain.js" defer></script></body></html>
+</dialog><script src="lesson.js" defer></script><script src="chain-plan.js" defer></script><script src="chain.js" defer></script><script src="print-files.js" defer></script></body></html>
